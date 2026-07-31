@@ -1,0 +1,12 @@
+# Extra aliases kept apart from the main config so they are easy to drop.
+[alias]
+  # show commits authored by the configured user name
+  mine = log --author="im-safa" --oneline
+  # list branches sorted by last commit date
+  recent = for-each-ref --sort=-committerdate --format="%(refname:short) %(committerdate:relative)" refs/heads/
+  # discard unstaged edits in one file
+  undo = checkout --
+  # stash including untracked files
+  save = stash push --include-untracked
+  # show the files touched by the last commit
+  showfiles = show --stat --oneline HEAD
