@@ -1,0 +1,7 @@
+# Settings consumed by install.sh.
+# The parser only understands simple "key: value" lines.
+backup_existing: true
+color_ui: auto
+pull_rebase: true
+# Branch name documented with the sample config.
+default_branch: main
