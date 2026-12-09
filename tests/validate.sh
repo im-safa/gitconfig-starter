@@ -37,6 +37,14 @@ else
   fail "color.ui missing"
 fi
 
+for include in aliases .gitconfig.local; do
+  if grep -Fq "$include" "${ROOT}/.gitconfig"; then
+    ok "include ${include}"
+  else
+    fail "include ${include} missing"
+  fi
+done
+
 python3 - "${ROOT}/settings.yml" <<'PY'
 import sys
 
